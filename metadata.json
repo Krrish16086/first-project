@@ -1,0 +1,6 @@
+{
+  "name": "ContextX",
+  "description": "ContextX: One Codebase. Every AI. The Right Context. The premier global directory and AI matcher for coding, AI, education, research, and developer tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
